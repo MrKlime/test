@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ім'я Прізвище — Портфоліо</title>
+</head>
+<body>
+
+  <header>
+    <h1>Ім'я Прізвище</h1>
+    <p>Спеціалізація (наприклад: Frontend-розробник / UI/UX дизайнер / Копірайтер)</p>
+    <nav>
+      <ul>
+        <li><a href="#about">Про мене</a></li>
+        <li><a href="#projects">Проєкти</a></li>
+        <li><a href="#skills">Навички</a></li>
+        <li><a href="#experience">Досвід</a></li>
+        <li><a href="#contact">Контакти</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <hr>
+
+  <main>
+    <section id="about">
+      <h2>Про мене</h2>
+      <p>Короткий абзац про те, чим ви займаєтесь, скільки маєте досвіду та які задачі вирішуєте для клієнтів чи команд.</p>
+    </section>
+
+    <section id="projects">
+      <h2>Вибрані проєкти</h2>
+
+      <article>
+        <h3>Назва проєкту 1</h3>
+        <p><strong>Роль:</strong> Ваша роль у проєкті | <strong>Рік:</strong> 2026</p>
+        <p>Опис задачі, вашого рішення та результату в цифрах або фактах.</p>
+        <p>
+          <a href="https://example.com" target="_blank" rel="noopener">Переглянути проєкт</a> |
+          <a href="https://github.com" target="_blank" rel="noopener">Вихідний код</a>
+        </p>
+      </article>
+
+      <article>
+        <h3>Назва проєкту 2</h3>
+        <p><strong>Роль:</strong> Ваша роль у проєкті | <strong>Рік:</strong> 2025</p>
+        <p>Опис задачі, вашого рішення та результату.</p>
+        <p>
+          <a href="https://example.com" target="_blank" rel="noopener">Переглянути проєкт</a>
+        </p>
+      </article>
+    </section>
+
+    <section id="skills">
+      <h2>Навички та інструменти</h2>
+      <ul>
+        <li><strong>Основні:</strong> HTML5, семантична верстка, доступність (A11y)</li>
+        <li><strong>Інструменти:</strong> Git, Figma, VS Code</li>
+        <li><strong>Мови:</strong> Українська (рідна), Англійська (B2)</li>
+      </ul>
+    </section>
+
+    <section id="experience">
+      <h2>Досвід роботи</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Період</th>
+            <th>Посада</th>
+            <th>Компанія</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>2024 — дотепер</td>
+            <td>Посада</td>
+            <td>Назва компанії</td>
+          </tr>
+          <tr>
+            <td>2022 — 2024</td>
+            <td>Попередня посада</td>
+            <td>Попередня компанія</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section id="contact">
+      <h2>Контакти</h2>
+      <ul>
+        <li>Email: <a href="mailto:name@example.com">name@example.com</a></li>
+        <li>Telegram: <a href="https://t.me" target="_blank" rel="noopener">@username</a></li>
+        <li>LinkedIn: <a href="https://linkedin.com" target="_blank" rel="noopener">Профіль LinkedIn</a></li>
+        <li>GitHub: <a href="https://github.com" target="_blank" rel="noopener">Профіль GitHub</a></li>
+      </ul>
+
+      <h3>Швидке повідомлення</h3>
+      <form action="#" method="post">
+        <p>
+          <label for="sender-name">Ваше ім'я</label><br>
+          <input type="text" id="sender-name" name="name" required>
+        </p>
+        <p>
+          <label for="sender-email">Ваш Email</label><br>
+          <input type="email" id="sender-email" name="email" required>
+        </p>
+        <p>
+          <label for="sender-message">Повідомлення</label><br>
+          <textarea id="sender-message" name="message" rows="4" required></textarea>
+        </p>
+        <p>
+          <button type="submit">Надіслати</button>
+        </p>
+      </form>
+    </section>
+  </main>
+
+  <hr>
+
+  <footer>
+    <p>&copy; 2026 Ім'я Прізвище. Зроблено на чистому HTML.</p>
+  </footer>
+
+</body>
+</html>
